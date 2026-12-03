@@ -1,5 +1,7 @@
 # Contexte Actif
 
+> **Version anglaise** : publiée le 03/12/2026 sur `/en/` (traduction première passe, relecture native et relecture religieuse des duas encore recommandées). Voir `i18n-en.md` pour les décisions, la grille USD 1:1 et la checklist.
+
 ## Session : Corrections du Compteur Dhikr - 19/02/2026
 
 ## Tâche en Cours : ✅ TERMINÉE

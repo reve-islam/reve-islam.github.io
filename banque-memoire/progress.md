@@ -121,3 +121,19 @@
 - ✅ Banque de mémoire complète
 - ✅ 26 cartes d'invocations (regroupées)
 - ✅ Compteur de dhikr robuste avec modale custom
+
+## Version anglaise — Publiée (03/12/2026)
+
+- [x] Planification validée et documentée dans `i18n-en.md`
+- [x] Décisions : `/en/`, marque « Dream Tafsir by Houssen », USD, page Afrique abandonnée
+- [x] Squelette `en/index.html` (head anglais, `hreflang`, sélecteur EN/FR)
+- [x] Squelette `en/privacy.html` (`noindex`)
+- [x] Traduction éditoriale du corps des deux pages
+- [x] Grille tarifaire USD validée : montants FR conservés à l'identique (8/18/30/20/55/85/67/119)
+- [x] Liens de paiement et messages WhatsApp anglais
+- [x] `data-keywords`, `title`, `alt`, `placeholder`, modales et `alert()` traduits
+- [x] Mise en ligne : `noindex` retiré de `en/index.html`, sélecteur `FR | EN` sur la page française
+- [x] `sitemap.xml`, `robots.txt`, `hreflang` et `canonical` en place
+- [ ] Relecture native par Houssen (post-publication)
+- [ ] Relecture religieuse des duas
+- [ ] Search Console + lien depuis la chaîne YouTube anglaise

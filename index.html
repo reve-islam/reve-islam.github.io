@@ -9,6 +9,11 @@
     <meta property="og:description" content="Interprétation authentique des rêves selon les sources islamiques. Accompagnement spirituel éthique. Formation complète disponible.">
     <meta property="og:image" content="profil.jpg">
     <meta property="og:type" content="website">
+
+    <link rel="canonical" href="https://reve-islam.github.io/">
+    <link rel="alternate" hreflang="fr" href="https://reve-islam.github.io/">
+    <link rel="alternate" hreflang="en" href="https://reve-islam.github.io/en/">
+    <link rel="alternate" hreflang="x-default" href="https://reve-islam.github.io/">
     
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌙</text></svg>">
     
@@ -56,6 +61,48 @@
             text-align: center;
             padding: 40px 20px;
             position: relative;
+        }
+
+        .lang-switch {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 0.8em;
+            font-weight: 700;
+            z-index: 2;
+        }
+
+        .lang-switch span,
+        .lang-switch a {
+            padding: 5px 10px;
+            border-radius: 20px;
+            text-decoration: none;
+            line-height: 1;
+        }
+
+        .lang-switch span {
+            background: white;
+            color: #1e3c72;
+        }
+
+        .lang-switch a {
+            color: white;
+            border: 1px solid rgba(255,255,255,0.45);
+            transition: background 0.2s;
+        }
+
+        .lang-switch a:hover {
+            background: rgba(255,255,255,0.18);
+        }
+
+        @media (max-width: 600px) {
+            .lang-switch {
+                top: 10px;
+                right: 10px;
+            }
         }
 
         .profile-img {
@@ -1071,6 +1118,10 @@
 <div class="container">
 
     <div class="profile-header">
+        <div class="lang-switch" aria-label="Sélecteur de langue">
+            <span aria-current="page">FR</span>
+            <a href="en/" hreflang="en" lang="en">EN</a>
+        </div>
         <img src="profil.jpg" alt="Houssen Mohsinaly" class="profile-img" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22120%22 viewBox=%220 0 120 120%22%3E%3Ccircle cx=%2260%22 cy=%2260%22 r=%2255%22 fill=%22%23e0e7ff%22/%3E%3Ctext x=%2260%22 y=%2270%22 text-anchor=%22middle%22 fill=%22%234f46e5%22 font-size=%2240%22%3E☪%3C/text%3E%3C/svg%3E'">
         <h1>Houssen Mohsinaly</h1>
         <p class="profile-bio">Interprétation authentique des rêves & Accompagnement spirituel éthique</p>
