@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Diagnostic spirituel éthique, discernement (sihr, mauvais œil, blocages) et accompagnement vers l'autonomie par la Self-Ruqya — Houssen Mohsinaly.">
+
+    <meta property="og:title" content="Diagnostic Spirituel & Accompagnement Éthique — Houssen Mohsinaly">
+    <meta property="og:description" content="Une approche calme, honnête et autonome pour faire le point sur votre situation spirituelle — sans dépendance ni fausses promesses.">
+    <meta property="og:image" content="profil.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://reve-islam.github.io/diagnostic.html">
+
+    <link rel="canonical" href="https://reve-islam.github.io/diagnostic.html">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>">
+
+    <title>Diagnostic Spirituel — Houssen Mohsinaly</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --navy: #0f2942;
+            --navy-light: #1e466b;
+            --plum: #4c1d95;
+            --purple: #6d28d9;
+            --purple-soft: #f5f3ff;
+            --purple-border: #ddd6fe;
+            --gold: #c89b3c;
+            --gold-soft: #fbf5e6;
+            --success: #059669;
+            --bg-color: #f1f5f9;
+            --surface: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --radius: 14px;
+            --shadow-sm: 0 2px 8px rgba(15, 41, 66, 0.05);
+            --shadow-md: 0 10px 30px rgba(15, 41, 66, 0.09);
+        }
+
+        html { scroll-behavior: smooth; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Lato', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 920px;
+            margin: 0 auto;
+            background: var(--surface);
+            box-shadow: 0 8px 40px rgba(15, 41, 66, 0.08);
+            min-height: 100vh;
+        }
+
+        /* TOP NAV */
+        .top-nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 22px;
+            background: rgba(15, 41, 66, 0.96);
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.86em;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .top-nav a {
+            color: rgba(255,255,255,0.9);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+
+        .top-nav a:hover { color: #f0d794; }
+        .top-nav-links { display: flex; gap: 16px; flex-wrap: wrap; }
+
+        /* HERO */
+        .hero {
+            background:
+                radial-gradient(circle at 20% 20%, rgba(167, 139, 250, 0.18) 0%, transparent 45%),
+                radial-gradient(circle at 85% 80%, rgba(200, 155, 60, 0.15) 0%, transparent 45%),
+                linear-gradient(135deg, var(--navy) 0%, #2e1a5a 100%);
+            color: white;
+            text-align: center;
+            padding: 44px 22px 38px;
+        }
+
+        .hero-pill {
+            display: inline-block;
+            background: rgba(255,255,255,0.14);
+            border: 1px solid rgba(255,255,255,0.28);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.78em;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            margin-bottom: 14px;
+        }
+
+        .profile-img {
+            width: 88px;
+            height: 88px;
+            border-radius: 50%;
+            border: 3px solid rgba(200, 155, 60, 0.85);
+            object-fit: cover;
+            margin: 0 auto 14px;
+            display: block;
+            box-shadow: 0 8px 22px rgba(0,0,0,0.25);
+        }
+
+        .hero h1 {
+            font-size: 2em;
+            font-weight: 700;
+            margin-bottom: 10px;
+            line-height: 1.25;
+        }
+
+        .hero p {
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 1.04em;
+            opacity: 0.93;
+            font-weight: 300;
+        }
+
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .trust-badge {
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.82em;
+            font-weight: 600;
+        }
+
+        /* MAIN CONTENT */
+        .main-content {
+            padding: 32px 26px;
+        }
+
+        .section-divider {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin: 32px 0 20px;
+            color: var(--text-muted);
+            font-weight: 700;
+            font-size: 0.88em;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+        }
+
+        .section-divider:first-child { margin-top: 0; }
+
+        .section-divider::before,
+        .section-divider::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--border);
+        }
+
+        /* BOUNDARY NOTICE (NO FREE OFFER) */
+        .boundary-banner {
+            background: var(--gold-soft);
+            border: 1px solid #ead8ac;
+            border-left: 4px solid var(--gold);
+            border-radius: 10px;
+            padding: 15px 18px;
+            margin-bottom: 26px;
+            font-size: 0.92em;
+            color: #6b4e16;
+            line-height: 1.55;
+        }
+
+        /* WHO IS IT FOR */
+        .who-box {
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--purple);
+            border-radius: 0 12px 12px 0;
+            padding: 20px 22px;
+            margin-bottom: 24px;
+        }
+
+        .who-box h2 {
+            font-size: 1.15em;
+            color: var(--navy);
+            margin-bottom: 10px;
+        }
+
+        .who-box ul {
+            padding-left: 18px;
+            color: #334155;
+            font-size: 0.95em;
+            line-height: 1.8;
+        }
+
+        /* DO / DON'T COMPARISON */
+        .compare-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .compare-card {
+            border-radius: 12px;
+            padding: 20px;
+            font-size: 0.92em;
+            border: 1px solid var(--border);
+        }
+
+        .compare-card.yes {
+            background: #f0fdf4;
+            border-color: #bbf7d0;
+        }
+
+        .compare-card.no {
+            background: #f8fafc;
+            border-color: #cbd5e1;
+        }
+
+        .compare-card h3 {
+            font-size: 1.02em;
+            margin-bottom: 10px;
+        }
+
+        .compare-card.yes h3 { color: #065f46; }
+        .compare-card.no h3 { color: #475569; }
+
+        .compare-card ul {
+            list-style: none;
+            line-height: 1.75;
+            color: #334155;
+        }
+
+        .compare-card.yes li::before { content: '✓ '; color: var(--success); font-weight: 700; }
+        .compare-card.no li::before { content: '✕ '; color: #94a3b8; font-weight: 700; }
+
+        /* OFFERS */
+        .offers-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin-bottom: 18px;
+            align-items: stretch;
+        }
+
+        .offer-card {
+            background: white;
+            border: 2px solid var(--purple-border);
+            border-radius: var(--radius);
+            padding: 26px 22px;
+            display: flex;
+            flex-direction: column;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.25s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .offer-card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-2px);
+        }
+
+        .offer-card.recommended {
+            border-color: var(--purple);
+            background: linear-gradient(to bottom, var(--purple-soft), #ffffff 38%);
+        }
+
+        .offer-card.extended {
+            border-color: var(--success);
+            background: linear-gradient(to bottom, #f0fdf4, #ffffff 38%);
+        }
+
+        .corner-badge {
+            position: absolute;
+            top: 16px;
+            right: -36px;
+            background: var(--purple);
+            color: white;
+            padding: 4px 40px;
+            font-size: 0.67em;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            transform: rotate(45deg);
+        }
+
+        .offer-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 10px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid #f1f5f9;
+            margin-bottom: 14px;
+        }
+
+        .offer-title {
+            font-size: 1.2em;
+            font-weight: 700;
+            color: var(--navy);
+        }
+
+        .offer-price {
+            font-size: 2.05em;
+            font-weight: 700;
+            color: var(--purple);
+            line-height: 1.05;
+            text-align: right;
+        }
+
+        .offer-card.extended .offer-price { color: #065f46; }
+
+        .offer-unit {
+            font-size: 0.78em;
+            color: var(--text-muted);
+            font-weight: 600;
+            text-align: right;
+            margin-top: 2px;
+        }
+
+        .offer-features {
+            list-style: none;
+            margin: 0 0 18px;
+            flex: 1;
+        }
+
+        .offer-features li {
+            padding: 6px 0;
+            display: flex;
+            align-items: flex-start;
+            gap: 9px;
+            font-size: 0.93em;
+            color: #334155;
+        }
+
+        .offer-features li::before {
+            content: '✓';
+            color: var(--success);
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .scope-note {
+            background: #f8fafc;
+            border: 1px dashed #cbd5e1;
+            border-radius: 8px;
+            padding: 10px 12px;
+            margin-bottom: 16px;
+            font-size: 0.83em;
+            color: #475569;
+            line-height: 1.45;
+        }
+
+        .btn-primary {
+            display: block;
+            width: 100%;
+            padding: 13px 16px;
+            border-radius: 8px;
+            text-align: center;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95em;
+            transition: all 0.25s;
+            background: var(--purple);
+            color: white;
+            border: 1.5px solid var(--purple);
+            margin-top: auto;
+        }
+
+        .btn-primary:hover {
+            background: var(--plum);
+            border-color: var(--plum);
+            transform: translateY(-1px);
+        }
+
+        .btn-primary.green {
+            background: var(--success);
+            border-color: var(--success);
+        }
+
+        .btn-primary.green:hover {
+            background: #047857;
+            border-color: #047857;
+        }
+
+        .payment-btn {
+            display: block;
+            width: 100%;
+            padding: 11px 14px;
+            background: #fff;
+            border: 1.5px solid #1d6fa5;
+            color: #1d6fa5;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 0.92em;
+            margin-top: 14px;
+            transition: all 0.2s;
+        }
+
+        .payment-btn:hover { background: #1d6fa5; color: white; }
+
+        .btn-whatsapp {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            background-color: #25D366;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1em;
+            box-shadow: 0 5px 18px rgba(37, 211, 102, 0.28);
+            transition: all 0.25s;
+        }
+
+        .btn-whatsapp:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 22px rgba(37, 211, 102, 0.38);
+        }
+
+        /* STEPS */
+        .process-steps {
+            background: var(--purple-soft);
+            border: 1px solid var(--purple-border);
+            border-radius: var(--radius);
+            padding: 24px;
+            margin: 24px 0;
+        }
+
+        .process-steps h3 {
+            color: var(--plum);
+            margin-bottom: 18px;
+            font-size: 1.1em;
+        }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+            gap: 16px;
+        }
+
+        .step-number {
+            width: 32px;
+            height: 32px;
+            background: var(--purple);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.92em;
+            margin-bottom: 8px;
+        }
+
+        .step strong {
+            color: var(--navy);
+            display: block;
+            margin-bottom: 3px;
+            font-size: 0.95em;
+        }
+
+        .step p {
+            font-size: 0.87em;
+            color: #475569;
+            line-height: 1.5;
+        }
+
+        /* TESTIMONIALS */
+        .testimonials {
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 24px;
+            margin: 24px 0;
+        }
+
+        .testimonials h3 {
+            color: var(--navy);
+            margin-bottom: 16px;
+            text-align: center;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 14px;
+        }
+
+        .testimonial {
+            background: white;
+            padding: 16px;
+            border-radius: 10px;
+            border-left: 3px solid var(--purple);
+            font-style: italic;
+            font-size: 0.92em;
+            color: #334155;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .testimonial-author {
+            font-style: normal;
+            font-weight: 700;
+            margin-top: 10px;
+            font-size: 0.86em;
+            color: var(--purple);
+        }
+
+        /* FAQ */
+        .faq-section {
+            background: #f8fafc;
+            border-radius: var(--radius);
+            padding: 24px;
+            margin: 24px 0;
+            border: 1px solid var(--border);
+        }
+
+        .faq-section h3 {
+            color: var(--navy);
+            margin-bottom: 14px;
+        }
+
+        .faq-item {
+            background: white;
+            border-radius: 10px;
+            padding: 14px 16px;
+            margin-bottom: 10px;
+            border: 1px solid var(--border);
+            cursor: pointer;
+            transition: border-color 0.2s;
+        }
+
+        .faq-item:last-child { margin-bottom: 0; }
+        .faq-item:hover { border-color: #94a3b8; }
+
+        .faq-question {
+            font-weight: 700;
+            font-size: 0.95em;
+            color: var(--text-main);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .faq-question::after {
+            content: '▾';
+            transition: transform 0.25s;
+            color: #94a3b8;
+            font-size: 1.1em;
+            flex-shrink: 0;
+        }
+
+        .faq-item.active .faq-question::after { transform: rotate(180deg); }
+
+        .faq-answer {
+            display: none;
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px solid #f1f5f9;
+            color: #475569;
+            font-size: 0.92em;
+            line-height: 1.65;
+        }
+
+        .faq-item.active .faq-answer { display: block; }
+
+        .medical-warning {
+            background-color: #fff1f2;
+            color: #9f1239;
+            border: 1px solid #fecdd3;
+            padding: 14px 16px;
+            border-radius: 10px;
+            font-size: 0.88em;
+            text-align: center;
+            font-weight: 600;
+            margin: 22px 0 8px;
+        }
+
+        /* PAYMENT */
+        .payment-section {
+            border-top: 1px solid var(--border);
+            padding: 34px 26px;
+            background: linear-gradient(to bottom, #ffffff, #f8fafc);
+            scroll-margin-top: 20px;
+        }
+
+        .payment-reassurance {
+            max-width: 620px;
+            margin: 8px auto 22px;
+            text-align: center;
+            font-size: 0.9em;
+            color: #475569;
+            background: #f0f9ff;
+            border: 1px solid #bae6fd;
+            padding: 10px 14px;
+            border-radius: 8px;
+        }
+
+        .payment-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+            gap: 16px;
+            margin: 18px 0 24px;
+        }
+
+        .payment-card {
+            background-color: #fff;
+            border: 1.5px solid var(--border);
+            border-radius: 12px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .payment-card.recommended {
+            border-color: var(--success);
+            border-width: 2px;
+            background: linear-gradient(to bottom, #f0fdf4, #ffffff 45%);
+        }
+
+        .payment-meta {
+            font-size: 0.89em;
+            margin-top: 10px;
+            line-height: 1.75;
+            color: #334155;
+        }
+
+        /* FOOTER */
+        .business-footer {
+            background-color: var(--navy);
+            color: #f8fafc;
+            padding: 34px 24px;
+            text-align: center;
+            border-top: 3px solid var(--gold);
+        }
+
+        .business-footer h3 {
+            color: #e5c982;
+            font-size: 1.05em;
+            margin-bottom: 12px;
+        }
+
+        .business-details {
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 0.9em;
+            line-height: 1.85;
+            color: #cbd5e1;
+        }
+
+        .business-details strong { color: #fff; }
+        .business-details a { color: #93c5fd; text-decoration: none; }
+        .business-details a:hover { text-decoration: underline; }
+
+        @media (max-width: 720px) {
+            .compare-grid, .offers-grid { grid-template-columns: 1fr; }
+            .main-content, .payment-section { padding: 22px 16px; }
+            .hero { padding: 36px 16px 30px; }
+            .hero h1 { font-size: 1.6em; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <nav class="top-nav" aria-label="Navigation">
+        <a href="index.html">← Retour à l’accueil</a>
+        <div class="top-nav-links">
+            <a href="index.html">🌙 Rêves &amp; Invocations</a>
+            <a href="afrique.html">🌍 Offre Afrique</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-pill">🛡️ Accompagnement privé &amp; confidentiel</div>
+        <img src="profil.jpg" alt="Houssen Mohsinaly" class="profile-img" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22120%22 viewBox=%220 0 120 120%22%3E%3Ccircle cx=%2260%22 cy=%2260%22 r=%2255%22 fill=%22%23e0e7ff%22/%3E%3Ctext x=%2260%22 y=%2270%22 text-anchor=%22middle%22 fill=%22%230f2942%22 font-size=%2240%22%3E🛡%3C/text%3E%3C/svg%3E'">
+        <h1>Diagnostic Spirituel &amp; Discernement</h1>
+        <p>Faire le point calmement sur une suspicion de sihr, mauvais œil ou blocages persistants — avec une méthode éthique qui vous rend <strong>autonome</strong>.</p>
+        <div class="trust-badges">
+            <div class="trust-badge">⭐ 15 ans de pratique</div>
+            <div class="trust-badge">🔒 100% Confidentiel</div>
+            <div class="trust-badge">🧭 Aucune dépendance</div>
+        </div>
+    </header>
+
+    <main class="main-content">
+
+        <div class="boundary-banner">
+            📌 <strong>Cadre de l’accompagnement :</strong> afin de garantir une écoute sérieuse et de réserver mon temps aux personnes engagées, <strong>je ne propose aucune analyse ni diagnostic gratuit</strong> par message ou en commentaire. Le démarrage se fait après validation du paiement.
+        </div>
+
+        <div class="who-box">
+            <h2>À qui s’adresse ce diagnostic ?</h2>
+            <ul>
+                <li><strong>Blocages répétés ou inexpliqués</strong> (mariage, travail, projets, tranquillité intérieure)</li>
+                <li><strong>Suspicion de sihr</strong> (sorcellerie), mauvais œil ('ayn) ou doute persistant</li>
+                <li><strong>Cauchemars récurrents</strong>, fatigue émotionnelle ou sentiment d’oppression</li>
+                <li><strong>Volonté d’y voir clair</strong> sans tomber dans la peur, la superstition ou la dépendance</li>
+            </ul>
+        </div>
+
+        <div class="compare-grid">
+            <div class="compare-card yes">
+                <h3>Ce que je fais</h3>
+                <ul>
+                    <li>Écoute structurée et bienveillante de votre situation</li>
+                    <li>Discernement entre fatigue, stress, waswas et piste spirituelle</li>
+                    <li>Programme personnalisé d’invocations et d’hygiène spirituelle</li>
+                    <li>Guide pratique de Self-Ruqya pour devenir autonome</li>
+                    <li>Suivi vocal encadré pour ajuster votre démarche</li>
+                </ul>
+            </div>
+            <div class="compare-card no">
+                <h3>Ce que je ne fais pas</h3>
+                <ul>
+                    <li>Je ne fais pas office de raqui à votre place</li>
+                    <li>Aucune promesse de miracle ni de guérison garantie</li>
+                    <li>Aucun diagnostic médical ni psychologique</li>
+                    <li>Aucune relation de dépendance ni suivi payant sans fin</li>
+                    <li>Aucune analyse gratuite « rapide » avant commande</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section-divider"><span>Formules &amp; Tarifs</span></div>
+
+        <div class="offers-grid">
+            <div class="offer-card recommended">
+                <div class="corner-badge">RECOMMANDÉ</div>
+                <div class="offer-header">
+                    <div class="offer-title">🛡️ Diagnostic Complet</div>
+                    <div>
+                        <div class="offer-price">55€</div>
+                        <div class="offer-unit">session + suivi 7 jours</div>
+                    </div>
+                </div>
+                <ul class="offer-features">
+                    <li><strong>Analyse approfondie</strong> de votre situation et symptômes</li>
+                    <li><strong>Diagnostic spirituel</strong> structuré et honnête</li>
+                    <li><strong>Invocations ciblées</strong> adaptées à votre cas</li>
+                    <li><strong>Programme d’hygiène spirituelle</strong> personnalisé</li>
+                    <li><strong>Guide de Self-Ruqya</strong> clair et applicable seul(e)</li>
+                    <li><strong>Suivi vocal encadré 7 jours</strong> sur WhatsApp</li>
+                </ul>
+                <div class="scope-note">
+                    ⏱️ <strong>Suivi encadré :</strong> jusqu’à 1 point vocal par jour sur 7 jours (réponse sous 24h — pas d’appels d’urgence ni de messages tardifs).
+                </div>
+                <a href="#paiement" class="btn-primary">Choisir le Diagnostic — 55€</a>
+            </div>
+
+            <div class="offer-card extended">
+                <div class="offer-header">
+                    <div class="offer-title">🔄 Suivi Prolongé</div>
+                    <div>
+                        <div class="offer-price">85€</div>
+                        <div class="offer-unit">diagnostic + suivi 14 jours</div>
+                    </div>
+                </div>
+                <ul class="offer-features">
+                    <li><strong>Tout le contenu</strong> du Diagnostic Complet (55€)</li>
+                    <li><strong>Suivi vocal encadré 14 jours</strong> sur WhatsApp</li>
+                    <li><strong>Ajustements progressifs</strong> selon votre évolution</li>
+                    <li><strong>Questions / réponses</strong> dédiées aux situations anciennes ou complexes</li>
+                </ul>
+                <div class="scope-note">
+                    ⏱️ <strong>Suivi encadré :</strong> jusqu’à 1 point vocal par jour sur 14 jours (réponse sous 24h).
+                </div>
+                <a href="#paiement" class="btn-primary green">Choisir le Suivi Prolongé — 85€</a>
+            </div>
+        </div>
+
+        <div class="process-steps">
+            <h3>📋 Comment se déroule l’accompagnement ?</h3>
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <strong>Réglez votre formule</strong>
+                    <p>55€ (suivi 7 jours) ou 85€ (suivi 14 jours) via une application sécurisée ci-dessous.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <strong>Envoyez le reçu</strong>
+                    <p>Sur WhatsApp, avec un court résumé factuel (situation, durée, questions clés).</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <strong>Analyse &amp; programme</strong>
+                    <p>Échanges vocaux structurés puis remise de votre guide Self-Ruqya personnalisé.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <strong>Suivi encadré</strong>
+                    <p>Un point d’avancement quotidien possible pendant 7 ou 14 jours pour ajuster sereinement.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="testimonials">
+            <h3>💬 Retours de personnes accompagnées</h3>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    « Après des mois de blocages dans ma vie professionnelle, le diagnostic a révélé des choses que je n'aurais jamais imaginées. Le programme de Ruqya m'a redonné espoir. »
+                    <div class="testimonial-author">— Amina, France</div>
+                </div>
+                <div class="testimonial">
+                    « Approche très professionnelle et éthique. Houssen prend le temps d'expliquer et de nous rendre autonomes. Je recommande vivement. »
+                    <div class="testimonial-author">— Youssef, Belgique</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="faq-section">
+            <h3>❓ Questions fréquentes</h3>
+            <div class="faq-item">
+                <div class="faq-question">Pouvez-vous jeter un œil gratuitement avant que je paie ?</div>
+                <div class="faq-answer">Non. L’écoute attentive, l’analyse et le discernement font partie intégrante de la consultation. Si vous souhaitez découvrir ma façon de travailler avant de réserver, vous pouvez regarder mes vidéos sur YouTube ou consulter les invocations en libre accès sur la page d’accueil.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Est-ce que vous pratiquez la ruqya à ma place ?</div>
+                <div class="faq-answer">Non. Mon approche consiste à vous aider à y voir clair et à vous apprendre à pratiquer la Self-Ruqya vous-même selon les sources authentiques, afin que vous restiez autonome.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Cela remplace-t-il un médecin ou un psychologue ?</div>
+                <div class="faq-answer">Absolument pas. De nombreux troubles physiques ou psychologiques peuvent ressembler à des symptômes spirituels. Consultez toujours un professionnel de santé pour tout problème médical ou de santé mentale.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Comment se passe le suivi de 7 ou 14 jours ?</div>
+                <div class="faq-answer">Tout se fait via WhatsApp par messages vocaux ou écrits, dans un cadre clair : jusqu’à 1 point par jour, avec une réponse sous 24h. Il n’y a pas de permanences nocturnes ni d’appels d’urgence.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Mes échanges restent-ils confidentiels ?</div>
+                <div class="faq-answer">Oui, strictement confidentiels. Aucune information personnelle n’est partagée ni utilisée sans autorisation.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Puis-je être remboursé ?</div>
+                <div class="faq-answer">En raison du fonctionnement des transferts internationaux et du temps consacré à votre dossier, les paiements reçus ne sont pas remboursables. Réservez uniquement lorsque vous êtes décidé(e) à vous engager dans la démarche.</div>
+            </div>
+        </div>
+
+        <div class="medical-warning">
+            ⚠️ <strong>Rappel essentiel :</strong> ce service propose uniquement un discernement et un accompagnement spirituels. Il ne remplace en aucun cas un avis, un diagnostic ou un traitement médical.
+        </div>
+
+    </main>
+
+    <!-- PAIEMENT -->
+    <section id="paiement" class="payment-section">
+        <h2 style="text-align: center; color: var(--navy); margin-bottom: 6px;">💳 Régler votre diagnostic</h2>
+        <p style="text-align: center; color: var(--text-muted); font-size: 0.94em;">Choisissez votre application d’envoi vers mon portefeuille mobile Mvola</p>
+
+        <div class="payment-reassurance">
+            🔒 Paiement par carte bancaire en ~2 minutes via une application reconnue — aucun compte bancaire malgache requis. Les éventuels frais sont affichés avant validation.
+        </div>
+
+        <div class="payment-grid">
+            <div class="payment-card recommended">
+                <div>
+                    <h3>💸 TapTap Send <span style="background: var(--success); color: white; padding: 2px 7px; border-radius: 4px; font-size: 0.65em; vertical-align: middle;">RECOMMANDÉ</span></h3>
+                    <div class="payment-meta">
+                        <strong>Mode :</strong> Portefeuille Mobile<br>
+                        <strong>Opérateur :</strong> Mvola (Telma)<br>
+                        <strong>Numéro :</strong> +261 34 18 547 16<br>
+                        <strong>Nom :</strong> Houssen Mohsinaly<br>
+                        <strong>Pays :</strong> Madagascar<br>
+                        <span style="color: var(--success); font-weight: 700;">✓ Frais bas &amp; réception immédiate</span>
+                    </div>
+                </div>
+                <a href="https://www.taptapsend.com/country-landing-pages/transferts-madagascar" class="payment-btn" target="_blank" rel="noopener" style="border-color: #ea580c; color: #ea580c;">
+                    Ouvrir TapTap Send →
+                </a>
+            </div>
+
+            <div class="payment-card">
+                <div>
+                    <h3>🏛️ Western Union</h3>
+                    <div class="payment-meta">
+                        <strong>Mode :</strong> Portefeuille Mobile<br>
+                        <strong>Opérateur :</strong> Mvola<br>
+                        <strong>Numéro :</strong> +261 34 18 547 16<br>
+                        <strong>Nom :</strong> Houssen Mohsinaly<br>
+                        <strong>Pays :</strong> Madagascar
+                    </div>
+                </div>
+                <a href="https://www.westernunion.com/fr/fr/send-money-to-madagascar.html" class="payment-btn" target="_blank" rel="noopener" style="border-color: #ca8a04; color: #713f12; background: #fefce8;">
+                    Ouvrir Western Union →
+                </a>
+            </div>
+
+            <div class="payment-card">
+                <div>
+                    <h3>🌍 Remitly</h3>
+                    <div class="payment-meta">
+                        <strong>Mode :</strong> Portefeuille Mobile<br>
+                        <strong>Opérateur :</strong> Mvola<br>
+                        <strong>Numéro :</strong> +261 34 18 547 16<br>
+                        <strong>Nom :</strong> Houssen Mohsinaly<br>
+                        <strong>Pays :</strong> Madagascar
+                    </div>
+                </div>
+                <a href="https://www.remitly.com/fr/fr/madagascar" class="payment-btn" target="_blank" rel="noopener" style="border-color: #0369a1; color: #0369a1;">
+                    Ouvrir Remitly →
+                </a>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 8px;">
+            <h3 style="color: #065f46; margin-bottom: 8px;">✅ Étape finale : confirmer votre dossier</h3>
+            <p style="margin-bottom: 14px; color: #334155; font-size: 0.94em; max-width: 580px; margin-left: auto; margin-right: auto;">
+                Envoyez la capture d’écran du reçu sur WhatsApp en précisant la formule choisie (<strong>55€</strong> ou <strong>85€</strong>) ainsi qu’un court résumé de votre situation.
+            </p>
+            <a href="https://wa.me/261341854716?text=Assalamu%20alaykum,%20je%20viens%20d'effectuer%20le%20paiement%20pour%20un%20Diagnostic%20Spirituel%20(55%E2%82%AC%20/%2085%E2%82%AC).%20Voici%20le%20re%C3%A7u%20ci-joint%20:" class="btn-whatsapp">
+                📱 Envoyer mon reçu sur WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <footer class="business-footer">
+        <h3>Informations Professionnelles</h3>
+        <div class="business-details">
+            <strong>Nom / Représentant :</strong> Houssen Mohsinaly<br>
+            <strong>Adresse :</strong> Lot IVW 5A - Anosizato Est, Antananarivo 101, Madagascar<br>
+            <strong>Email :</strong> <a href="mailto:houssen_moshine@yahoo.fr">houssen_moshine@yahoo.fr</a><br>
+            <strong>WhatsApp / Téléphone :</strong> <a href="tel:+261341854716">+261 34 18 547 16</a>
+        </div>
+        <div style="margin-top: 20px; font-size: 0.8em; color: #94a3b8; border-top: 1px solid rgba(255,255,255,0.12); padding-top: 14px;">
+            © 2026 Houssen Mohsinaly. Tous droits réservés. • <a href="index.html" style="color: #93c5fd; text-decoration: none;">Accueil</a>
+        </div>
+    </footer>
+
+</div>
+
+<script>
+    document.querySelectorAll('.faq-item').forEach(item => {
+        item.addEventListener('click', () => item.classList.toggle('active'));
+    });
+</script>
+
+</body>
+</html>
