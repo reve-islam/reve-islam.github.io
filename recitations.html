@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Récitations spirituelles personnalisées en arabe (Dua Kamil, Al-Jawshan, Al Nasr Wal Mahaba, Sourate Yasin, Yunus, Yusuf, 3 Qul) — Houssen Mohsinaly.">
+
+    <meta property="og:title" content="Récitations Spirituelles sur Demande — Houssen Mohsinaly">
+    <meta property="og:description" content="Service optionnel de récitation en arabe pour les personnes qui ne lisent pas l'arabe, traversent une épreuve ou souhaitent honorer un défunt.">
+    <meta property="og:image" content="profil.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://reve-islam.github.io/recitations.html">
+
+    <link rel="canonical" href="https://reve-islam.github.io/recitations.html">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📿</text></svg>">
+
+    <title>Récitations Spirituelles — Houssen Mohsinaly</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --navy: #0f2942;
+            --teal: #0f766e;
+            --teal-dark: #115e59;
+            --teal-soft: #f0fdfa;
+            --teal-border: #99f6e4;
+            --gold: #c89b3c;
+            --gold-soft: #fbf5e6;
+            --success: #059669;
+            --bg-color: #f1f5f9;
+            --surface: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --radius: 14px;
+            --shadow-sm: 0 2px 8px rgba(15, 41, 66, 0.05);
+            --shadow-md: 0 10px 30px rgba(15, 41, 66, 0.09);
+        }
+
+        html { scroll-behavior: smooth; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Lato', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            background: var(--surface);
+            box-shadow: 0 8px 40px rgba(15, 41, 66, 0.08);
+            min-height: 100vh;
+        }
+
+        /* TOP NAV */
+        .top-nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 22px;
+            background: rgba(15, 41, 66, 0.96);
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.86em;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .top-nav a {
+            color: rgba(255,255,255,0.9);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+
+        .top-nav a:hover { color: #f0d794; }
+        .top-nav-links { display: flex; gap: 16px; flex-wrap: wrap; }
+
+        /* HERO */
+        .hero {
+            background:
+                radial-gradient(circle at 20% 25%, rgba(45, 212, 191, 0.16) 0%, transparent 45%),
+                radial-gradient(circle at 82% 78%, rgba(200, 155, 60, 0.16) 0%, transparent 45%),
+                linear-gradient(135deg, var(--navy) 0%, #134e4a 100%);
+            color: white;
+            text-align: center;
+            padding: 44px 22px 38px;
+        }
+
+        .hero-pill {
+            display: inline-block;
+            background: rgba(255,255,255,0.14);
+            border: 1px solid rgba(255,255,255,0.28);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.78em;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            margin-bottom: 14px;
+        }
+
+        .profile-img {
+            width: 88px;
+            height: 88px;
+            border-radius: 50%;
+            border: 3px solid rgba(200, 155, 60, 0.85);
+            object-fit: cover;
+            margin: 0 auto 14px;
+            display: block;
+            box-shadow: 0 8px 22px rgba(0,0,0,0.25);
+        }
+
+        .hero h1 {
+            font-size: 2em;
+            font-weight: 700;
+            margin-bottom: 10px;
+            line-height: 1.25;
+        }
+
+        .hero p {
+            max-width: 620px;
+            margin: 0 auto;
+            font-size: 1.03em;
+            opacity: 0.93;
+            font-weight: 300;
+        }
+
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .trust-badge {
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.82em;
+            font-weight: 600;
+        }
+
+        /* MAIN */
+        .main-content { padding: 32px 26px; }
+
+        .ethics-banner {
+            background: var(--gold-soft);
+            border: 1px solid #ead8ac;
+            border-left: 4px solid var(--gold);
+            border-radius: 10px;
+            padding: 16px 20px;
+            margin-bottom: 28px;
+            font-size: 0.92em;
+            color: #6b4e16;
+            line-height: 1.6;
+        }
+
+        .ethics-banner strong { color: #523b0d; }
+
+        .section-divider {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin: 34px 0 18px;
+            color: var(--text-muted);
+            font-weight: 700;
+            font-size: 0.88em;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+        }
+
+        .section-divider::before,
+        .section-divider::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--border);
+        }
+
+        /* GRIDS & CARDS */
+        .offers-grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            align-items: stretch;
+        }
+
+        .offers-grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            align-items: stretch;
+        }
+
+        .offer-card {
+            background: white;
+            border: 1.5px solid var(--border);
+            border-radius: var(--radius);
+            padding: 24px 20px;
+            display: flex;
+            flex-direction: column;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.25s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .offer-card:hover {
+            border-color: var(--teal);
+            box-shadow: var(--shadow-md);
+            transform: translateY(-2px);
+        }
+
+        .offer-card.highlight {
+            border-color: var(--teal);
+            border-width: 2px;
+            background: linear-gradient(to bottom, var(--teal-soft), #ffffff 42%);
+        }
+
+        .offer-card.premium {
+            border-color: var(--gold);
+            border-width: 2px;
+            background: linear-gradient(to bottom, #fdfaf1, #ffffff 42%);
+        }
+
+        .tag-pill {
+            display: inline-block;
+            font-size: 0.7em;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            padding: 3px 9px;
+            border-radius: 20px;
+            margin-bottom: 10px;
+            background: #e2e8f0;
+            color: #334155;
+            align-self: flex-start;
+        }
+
+        .tag-pill.teal { background: #ccfbf1; color: #115e59; }
+        .tag-pill.gold { background: #fef3c7; color: #92400e; }
+
+        .offer-header {
+            padding-bottom: 14px;
+            border-bottom: 1px solid #f1f5f9;
+            margin-bottom: 14px;
+        }
+
+        .offer-title {
+            font-size: 1.18em;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 6px;
+            line-height: 1.3;
+        }
+
+        .offer-price-row {
+            display: flex;
+            align-items: baseline;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .offer-price {
+            font-size: 1.95em;
+            font-weight: 700;
+            color: var(--teal);
+            line-height: 1.05;
+        }
+
+        .offer-card.premium .offer-price { color: #92400e; }
+
+        .offer-unit {
+            font-size: 0.82em;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        .offer-desc {
+            font-size: 0.91em;
+            color: #475569;
+            margin-bottom: 14px;
+            line-height: 1.55;
+        }
+
+        .offer-features {
+            list-style: none;
+            margin: 0 0 18px;
+            flex: 1;
+        }
+
+        .offer-features li {
+            padding: 5px 0;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            font-size: 0.9em;
+            color: #334155;
+        }
+
+        .offer-features li::before {
+            content: '✓';
+            color: var(--teal);
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .offer-card.premium .offer-features li::before { color: #b45309; }
+
+        .btn-card {
+            display: block;
+            width: 100%;
+            padding: 12px 14px;
+            border-radius: 8px;
+            text-align: center;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.92em;
+            transition: all 0.2s;
+            background: white;
+            color: var(--teal);
+            border: 1.5px solid var(--teal);
+            margin-top: auto;
+        }
+
+        .btn-card:hover { background: var(--teal); color: white; }
+
+        .btn-card.solid {
+            background: var(--teal);
+            color: white;
+        }
+        .btn-card.solid:hover {
+            background: var(--teal-dark);
+            border-color: var(--teal-dark);
+        }
+
+        .btn-card.gold {
+            background: #92400e;
+            border-color: #92400e;
+            color: white;
+        }
+        .btn-card.gold:hover {
+            background: #78350f;
+            border-color: #78350f;
+        }
+
+        .addon-note {
+            margin-top: 16px;
+            background: #f8fafc;
+            border: 1px dashed #cbd5e1;
+            border-radius: 10px;
+            padding: 12px 16px;
+            font-size: 0.88em;
+            color: #475569;
+            text-align: center;
+        }
+
+        /* PROCESS */
+        .process-steps {
+            background: var(--teal-soft);
+            border: 1px solid #ccfbf1;
+            border-radius: var(--radius);
+            padding: 24px;
+            margin: 30px 0 24px;
+        }
+
+        .process-steps h3 {
+            color: var(--teal-dark);
+            margin-bottom: 18px;
+            font-size: 1.1em;
+        }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 16px;
+        }
+
+        .step-number {
+            width: 32px;
+            height: 32px;
+            background: var(--teal);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.92em;
+            margin-bottom: 8px;
+        }
+
+        .step strong {
+            color: var(--navy);
+            display: block;
+            margin-bottom: 3px;
+            font-size: 0.95em;
+        }
+
+        .step p {
+            font-size: 0.87em;
+            color: #475569;
+            line-height: 1.5;
+        }
+
+        /* FAQ */
+        .faq-section {
+            background: #f8fafc;
+            border-radius: var(--radius);
+            padding: 24px;
+            margin: 24px 0 8px;
+            border: 1px solid var(--border);
+        }
+
+        .faq-section h3 {
+            color: var(--navy);
+            margin-bottom: 14px;
+        }
+
+        .faq-item {
+            background: white;
+            border-radius: 10px;
+            padding: 14px 16px;
+            margin-bottom: 10px;
+            border: 1px solid var(--border);
+            cursor: pointer;
+            transition: border-color 0.2s;
+        }
+
+        .faq-item:last-child { margin-bottom: 0; }
+        .faq-item:hover { border-color: #94a3b8; }
+
+        .faq-question {
+            font-weight: 700;
+            font-size: 0.95em;
+            color: var(--text-main);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .faq-question::after {
+            content: '▾';
+            transition: transform 0.25s;
+            color: #94a3b8;
+            font-size: 1.1em;
+            flex-shrink: 0;
+        }
+
+        .faq-item.active .faq-question::after { transform: rotate(180deg); }
+
+        .faq-answer {
+            display: none;
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px solid #f1f5f9;
+            color: #475569;
+            font-size: 0.92em;
+            line-height: 1.65;
+        }
+
+        .faq-item.active .faq-answer { display: block; }
+
+        /* PAYMENT */
+        .payment-section {
+            border-top: 1px solid var(--border);
+            padding: 34px 26px;
+            background: linear-gradient(to bottom, #ffffff, #f8fafc);
+            scroll-margin-top: 20px;
+        }
+
+        .payment-reassurance {
+            max-width: 640px;
+            margin: 8px auto 22px;
+            text-align: center;
+            font-size: 0.9em;
+            color: #475569;
+            background: #f0f9ff;
+            border: 1px solid #bae6fd;
+            padding: 10px 14px;
+            border-radius: 8px;
+        }
+
+        .payment-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+            gap: 16px;
+            margin: 18px 0 24px;
+        }
+
+        .payment-card {
+            background-color: #fff;
+            border: 1.5px solid var(--border);
+            border-radius: 12px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .payment-card.recommended {
+            border-color: var(--success);
+            border-width: 2px;
+            background: linear-gradient(to bottom, #f0fdf4, #ffffff 45%);
+        }
+
+        .payment-meta {
+            font-size: 0.89em;
+            margin-top: 10px;
+            line-height: 1.75;
+            color: #334155;
+        }
+
+        .payment-btn {
+            display: block;
+            width: 100%;
+            padding: 11px 14px;
+            background: #fff;
+            border: 1.5px solid #1d6fa5;
+            color: #1d6fa5;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 0.92em;
+            margin-top: 14px;
+            transition: all 0.2s;
+        }
+
+        .payment-btn:hover { background: #1d6fa5; color: white; }
+
+        .btn-whatsapp {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            background-color: #25D366;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1em;
+            box-shadow: 0 5px 18px rgba(37, 211, 102, 0.28);
+            transition: all 0.25s;
+        }
+
+        .btn-whatsapp:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 22px rgba(37, 211, 102, 0.38);
+        }
+
+        /* FOOTER */
+        .business-footer {
+            background-color: var(--navy);
+            color: #f8fafc;
+            padding: 34px 24px;
+            text-align: center;
+            border-top: 3px solid var(--gold);
+        }
+
+        .business-footer h3 {
+            color: #e5c982;
+            font-size: 1.05em;
+            margin-bottom: 12px;
+        }
+
+        .business-details {
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 0.9em;
+            line-height: 1.85;
+            color: #cbd5e1;
+        }
+
+        .business-details strong { color: #fff; }
+        .business-details a { color: #93c5fd; text-decoration: none; }
+        .business-details a:hover { text-decoration: underline; }
+
+        @media (max-width: 780px) {
+            .offers-grid-3, .offers-grid-2 { grid-template-columns: 1fr; }
+            .main-content, .payment-section { padding: 22px 16px; }
+            .hero { padding: 36px 16px 30px; }
+            .hero h1 { font-size: 1.6em; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <nav class="top-nav" aria-label="Navigation">
+        <a href="index.html">← Retour à l’accueil</a>
+        <div class="top-nav-links">
+            <a href="index.html">🌙 Rêves &amp; Invocations</a>
+            <a href="diagnostic.html">🛡️ Diagnostic</a>
+            <a href="afrique.html">🌍 Afrique</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-pill">📿 Service optionnel sur demande</div>
+        <img src="profil.jpg" alt="Houssen Mohsinaly" class="profile-img" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22120%22 viewBox=%220 0 120 120%22%3E%3Ccircle cx=%2260%22 cy=%2260%22 r=%2255%22 fill=%22%23e0e7ff%22/%3E%3Ctext x=%2260%22 y=%2270%22 text-anchor=%22middle%22 fill=%22%230f2942%22 font-size=%2240%22%3E📿%3C/text%3E%3C/svg%3E'">
+        <h1>Récitations Spirituelles en Arabe</h1>
+        <p>Un soutien ponctuel pour celles et ceux qui ne lisent pas encore l’arabe, traversent une période difficile ou souhaitent faire réciter une sourate à la mémoire d’un défunt.</p>
+        <div class="trust-badges">
+            <div class="trust-badge">⭐ 15 ans de pratique</div>
+            <div class="trust-badge">🔒 100% Confidentiel</div>
+            <div class="trust-badge">✓ Confirmation WhatsApp</div>
+        </div>
+    </header>
+
+    <main class="main-content">
+
+        <div class="ethics-banner">
+            📌 <strong>Important &amp; transparent :</strong> ce service est <strong>100 % optionnel</strong>. Si vous préférez réciter vous-même (ce qui reste toujours encouragé), les fichiers audio et PDF d’accompagnement sont déjà fournis lors du <a href="diagnostic.html" style="color: #523b0d; font-weight: 700;">Diagnostic</a>. <strong>Allah seul exauce, protège et guérit</strong> : le tarif couvre uniquement le temps, la concentration et l’engagement consacrés à la récitation en votre nom.
+        </div>
+
+        <!-- NIVEAU 1 : COURTES & RÉCURRENTES -->
+        <div class="section-divider"><span>Récitations ciblées &amp; Hommage aux défunts</span></div>
+
+        <div class="offers-grid-3">
+            <div class="offer-card">
+                <span class="tag-pill">Protection • 7×</span>
+                <div class="offer-header">
+                    <div class="offer-title">Les 3 Sourates (3 Qul)</div>
+                    <div class="offer-price-row">
+                        <span class="offer-price">10€</span>
+                        <span class="offer-unit">7 cycles</span>
+                    </div>
+                </div>
+                <p class="offer-desc">Al-Ikhlas, Al-Falaq et An-Nas récitées <strong>7 fois chacune</strong> avec intention de protection et d’apaisement.</p>
+                <ul class="offer-features">
+                    <li>7 récitations de chaque sourate</li>
+                    <li>À votre nom ou celui d’un proche</li>
+                    <li>Confirmation de fin sur WhatsApp</li>
+                </ul>
+                <a href="#paiement" class="btn-card">Choisir — 10€</a>
+            </div>
+
+            <div class="offer-card highlight">
+                <span class="tag-pill teal">Invocations</span>
+                <div class="offer-header">
+                    <div class="offer-title">Dua Kamil</div>
+                    <div class="offer-price-row">
+                        <span class="offer-price">12€</span>
+                        <span class="offer-unit">récitation complète</span>
+                    </div>
+                </div>
+                <p class="offer-desc">L'une des plus puissantes invocations contre la sorcellerie, la jalousie, le mauvais et les ennemis.</p>
+                <ul class="offer-features">
+                    <li>Récitation intégrale en arabe</li>
+                    <li>Intention dédiée à votre situation</li>
+                    <li>Confirmation de fin sur WhatsApp</li>
+                </ul>
+                <a href="#paiement" class="btn-card solid">Choisir — 12€</a>
+            </div>
+
+            <div class="offer-card">
+                <span class="tag-pill">Défunts • 2 vendredis</span>
+                <div class="offer-header">
+                    <div class="offer-title">Sourate Yasin</div>
+                    <div class="offer-price-row">
+                        <span class="offer-price">15€</span>
+                        <span class="offer-unit">2 vendredis / mois</span>
+                    </div>
+                </div>
+                <p class="offer-desc">Récitation dédiée à la mémoire d’un parent ou d’un proche défunt, effectuée <strong>deux vendredis dans le mois</strong>.</p>
+                <ul class="offer-features">
+                    <li>2 récitations complètes (vendredis)</li>
+                    <li>Intention formulée au nom du défunt</li>
+                    <li>Confirmation à chaque vendredi</li>
+                </ul>
+                <a href="#paiement" class="btn-card">Choisir — 15€</a>
+            </div>
+        </div>
+
+        <!-- NIVEAU 2 : SOURATES ENTIÈRES -->
+        <div class="section-divider"><span>Sourates entières</span></div>
+
+        <div class="offers-grid-2">
+            <div class="offer-card">
+                <span class="tag-pill">Sourate complète • 109 versets</span>
+                <div class="offer-header">
+                    <div class="offer-title">Sourate Yunus</div>
+                    <div class="offer-price-row">
+                        <span class="offer-price">30€</span>
+                        <span class="offer-unit">récitation intégrale</span>
+                    </div>
+                </div>
+                <p class="offer-desc">Récitation complète et posée de la Sourate 10 (Yunus) contre la sorcellerie et les djinns malveillants</p>
+                <ul class="offer-features">
+                    <li>Lecture intégrale des 109 versets</li>
+                    <li>Intention dédiée en votre nom</li>
+                    <li>Confirmation sur WhatsApp dès la fin</li>
+                </ul>
+                <a href="#paiement" class="btn-card">Choisir Sourate Yunus — 30€</a>
+            </div>
+
+            <div class="offer-card">
+                <span class="tag-pill">Sourate complète • 111 versets</span>
+                <div class="offer-header">
+                    <div class="offer-title">Sourate Yusuf</div>
+                    <div class="offer-price-row">
+                        <span class="offer-price">30€</span>
+                        <span class="offer-unit">récitation intégrale</span>
+                    </div>
+                </div>
+                <p class="offer-desc">Récitation complète et posée de la Sourate 12 (Yusuf), associée à la patience, la confiance et le soulagement après l’épreuve. Cette sourate est aussi utilisée pour retrouver des personnes disparues, par exemple, dans le cas d'une fugue.</p>
+                <ul class="offer-features">
+                    <li>Lecture intégrale des 111 versets</li>
+                    <li>Intention dédiée en votre nom</li>
+                    <li>Confirmation sur WhatsApp dès la fin</li>
+                </ul>
+                <a href="#paiement" class="btn-card">Choisir Sourate Yusuf — 30€</a>
+            </div>
+        </div>
+
+        <!-- NIVEAU 3 : CYCLES & GRANDES RÉCITATIONS -->
+        <div class="section-divider"><span>Cycles sur 7 jours &amp; Grandes invocations</span></div>
+
+        <div class="offers-grid-2">
+            <div class="offer-card highlight">
+                <span class="tag-pill teal">Cycle 7 jours • 5€ / jour</span>
+                <div class="offer-header">
+                    <div class="offer-title">Dua Al-Jawshan</div>
+                    <div class="offer-price-row">
+                        <span class="offer-price">35€</span>
+                        <span class="offer-unit">la semaine complète</span>
+                    </div>
+                </div>
+                <p class="offer-desc">Notre version structurée en <strong>7 parties</strong>, récitée jour après jour pendant toute une semaine (ex. formule ponctuelle ou renouvelable 1 semaine par mois).</p> 
+
+                <p class="offer-desc">Al-Jawshan qui signifie littéralement "bouclier" est une invocation pour la protection contre les maladies et les dangers divers au quotidien. Pendant le covid,  beaucoup de communautés recommandaient à leurs membres de réciter Jawshan</p>
+                <ul class="offer-features">
+                    <li>Les 7 parties réparties du jour 1 au jour 7</li>
+                    <li>Intention maintenue chaque jour en votre nom</li>
+                    <li>Suivi / confirmation quotidienne sur WhatsApp</li>
+                    <li>Possibilité de renouveler 1 semaine / mois</li>
+                </ul>
+                <a href="#paiement" class="btn-card solid">Choisir Al-Jawshan — 35€</a>
+            </div>
+
+            <div class="offer-card premium">
+                <span class="tag-pill gold">Très longue invocation</span>
+                <div class="offer-header">
+                    <div class="offer-title">Dua Al Nasr Wal Mahaba</div>
+                    <div class="offer-price-row">
+                        <span class="offer-price">50€</span>
+                        <span class="offer-unit">récitation complète</span>
+                    </div>
+                </div>
+                <p class="offer-desc">Très longue invocation demandant un temps prolongé, du calme et une grande concentration.Al Nasr Wal Mahaba a été créé par l'imam Ali A.S.M. Et contrairement à d'autres duas, l'imam Ali a créé Al Nasr Wal Mahaba spécialement pour lui et sa protection. Il a sélectionné soigneusement les versets les plus puissants du Coran pour faire cette Dua. Il ne se déplaçait jamais sans cette dua et elle était intégrée dans le fourreau de son épée.</p>
+                <p class="offer-desc">Al Nasr Wal Mahaba est utilisé lors des grandes épreuves, quelque chose de ponctuel, mais qui est grave. Par exemple, avant un procès, avant un examen que vous voulez passer. Vous avez peur d'ennemis déclarés qui vous menacent, etc.</p>
+                <ul class="offer-features">
+                    <li>Récitation intégrale complète en arabe</li>
+                    <li>Séance dédiée au calme en votre nom</li>
+                    <li>Confirmation personnalisée sur WhatsApp</li>
+                </ul>
+                <a href="#paiement" class="btn-card gold">Choisir Al Nasr Wal Mahaba — 50€</a>
+            </div>
+        </div>
+
+        <div class="addon-note">
+            💡 <strong>Astuce :</strong> vous pouvez combiner plusieurs récitations dans un même envoi (ex. <em>3 Qul + Dua Kamil</em>) afin d’éviter plusieurs petits transferts séparés.
+        </div>
+
+        <div class="process-steps">
+            <h3>📋 Comment se déroule votre commande ?</h3>
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <strong>Choisissez votre récitation</strong>
+                    <p>Sélectionnez une ou plusieurs formules selon votre intention.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <strong>Réglez via transfert</strong>
+                    <p>TapTap Send (recommandé), Western Union ou Remitly ci-dessous.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <strong>Envoyez le reçu + l’intention</strong>
+                    <p>Sur WhatsApp, précisez la dua choisie et le prénom de la personne (ou du défunt).</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <strong>Confirmation de récitation</strong>
+                    <p>Je vous confirme la récitation effectuée (ou chaque jour pour le cycle Jawshan 7 jours).</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="faq-section">
+            <h3>❓ Questions fréquentes</h3>
+            <div class="faq-item">
+                <div class="faq-question">Puis-je simplement recevoir l’audio pour écouter ou réciter moi-même ?</div>
+                <div class="faq-answer">Oui. Pour les personnes accompagnées en Diagnostic, les audios et PDF déjà préparés sont inclus afin de favoriser votre autonomie. Cette page est dédiée uniquement à celles et ceux qui souhaitent en plus une récitation effectuée personnellement en leur nom.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Puis-je commander une récitation au nom d’un proche ou d’un défunt ?</div>
+                <div class="faq-answer">Oui, tout à fait — c’est notamment le cas pour Sourate Yasin (2 vendredis par mois). Indiquez simplement le prénom concerné dans votre message WhatsApp.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Comment saurai-je que la récitation a bien été faite ?</div>
+                <div class="faq-answer">Je vous envoie systématiquement un message ou vocal de confirmation sur WhatsApp une fois la récitation terminée (et à chaque étape pour Sourate Yasin sur 2 vendredis et Dua Al-Jawshan sur 7 jours).</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Garantissez-vous un résultat précis ?</div>
+                <div class="faq-answer">Non, jamais. En Islam, seul Allah accorde la délivrance, la protection et la guérison. Le tarif rémunère uniquement le temps, la régularité et la concentration consacrés à la récitation.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Proposez-vous des récitations gratuites sur demande ?</div>
+                <div class="faq-answer">Non, les récitations personnalisées demandent du temps et de la disponibilité et ne sont pas réalisées gratuitement. Vous pouvez en revanche utiliser librement les 26 invocations gratuites sur la page d’accueil.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Puis-je annuler ou être remboursé ?</div>
+                <div class="faq-answer">En raison des transferts internationaux et de l’engagement de temps pris dès validation, les paiements reçus ne sont pas remboursables.</div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- PAIEMENT -->
+    <section id="paiement" class="payment-section">
+        <h2 style="text-align: center; color: var(--navy); margin-bottom: 6px;">💳 Régler votre récitation</h2>
+        <p style="text-align: center; color: var(--text-muted); font-size: 0.94em;">Choisissez votre application d’envoi vers mon portefeuille mobile Mvola</p>
+
+        <div class="payment-reassurance">
+            🔒 Paiement par carte bancaire en ~2 minutes via une application reconnue — aucun compte bancaire malgache requis. Les éventuels frais sont affichés avant validation.
+        </div>
+
+        <div class="payment-grid">
+            <div class="payment-card recommended">
+                <div>
+                    <h3>💸 TapTap Send <span style="background: var(--success); color: white; padding: 2px 7px; border-radius: 4px; font-size: 0.65em; vertical-align: middle;">RECOMMANDÉ</span></h3>
+                    <div class="payment-meta">
+                        <strong>Mode :</strong> Portefeuille Mobile<br>
+                        <strong>Opérateur :</strong> Mvola (Telma)<br>
+                        <strong>Numéro :</strong> +261 34 18 547 16<br>
+                        <strong>Nom :</strong> Houssen Mohsinaly<br>
+                        <strong>Pays :</strong> Madagascar<br>
+                        <span style="color: var(--success); font-weight: 700;">✓ Frais bas &amp; réception immédiate</span>
+                    </div>
+                </div>
+                <a href="https://www.taptapsend.com/country-landing-pages/transferts-madagascar" class="payment-btn" target="_blank" rel="noopener" style="border-color: #ea580c; color: #ea580c;">
+                    Ouvrir TapTap Send →
+                </a>
+            </div>
+
+            <div class="payment-card">
+                <div>
+                    <h3>🏛️ Western Union</h3>
+                    <div class="payment-meta">
+                        <strong>Mode :</strong> Portefeuille Mobile<br>
+                        <strong>Opérateur :</strong> Mvola<br>
+                        <strong>Numéro :</strong> +261 34 18 547 16<br>
+                        <strong>Nom :</strong> Houssen Mohsinaly<br>
+                        <strong>Pays :</strong> Madagascar
+                    </div>
+                </div>
+                <a href="https://www.westernunion.com/fr/fr/send-money-to-madagascar.html" class="payment-btn" target="_blank" rel="noopener" style="border-color: #ca8a04; color: #713f12; background: #fefce8;">
+                    Ouvrir Western Union →
+                </a>
+            </div>
+
+            <div class="payment-card">
+                <div>
+                    <h3>🌍 Remitly</h3>
+                    <div class="payment-meta">
+                        <strong>Mode :</strong> Portefeuille Mobile<br>
+                        <strong>Opérateur :</strong> Mvola<br>
+                        <strong>Numéro :</strong> +261 34 18 547 16<br>
+                        <strong>Nom :</strong> Houssen Mohsinaly<br>
+                        <strong>Pays :</strong> Madagascar
+                    </div>
+                </div>
+                <a href="https://www.remitly.com/fr/fr/madagascar" class="payment-btn" target="_blank" rel="noopener" style="border-color: #0369a1; color: #0369a1;">
+                    Ouvrir Remitly →
+                </a>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 8px;">
+            <h3 style="color: #065f46; margin-bottom: 8px;">✅ Étape finale : transmettre votre intention</h3>
+            <p style="margin-bottom: 14px; color: #334155; font-size: 0.94em; max-width: 600px; margin-left: auto; margin-right: auto;">
+                Envoyez la capture d’écran du reçu sur WhatsApp avec le <strong>nom de la récitation choisie</strong> et le <strong>prénom concerné</strong> (ou celui du défunt pour Sourate Yasin).
+            </p>
+            <a href="https://wa.me/261341854716?text=Assalamu%20alaykum,%20je%20viens%20d'effectuer%20le%20paiement%20pour%20une%20r%C3%A9citation%20spirituelle.%20R%C3%A9citation%20choisie%20:%20%0APr%C3%A9nom%20/%20intention%20:%20%0AVoici%20le%20re%C3%A7u%20ci-joint." class="btn-whatsapp">
+                📱 Confirmer sur WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <footer class="business-footer">
+        <h3>Informations Professionnelles</h3>
+        <div class="business-details">
+            <strong>Nom / Représentant :</strong> Houssen Mohsinaly<br>
+            <strong>Adresse :</strong> Lot IVW 5A - Anosizato Est, Antananarivo 101, Madagascar<br>
+            <strong>Email :</strong> <a href="mailto:houssen_moshine@yahoo.fr">houssen_moshine@yahoo.fr</a><br>
+            <strong>WhatsApp / Téléphone :</strong> <a href="tel:+261341854716">+261 34 18 547 16</a>
+        </div>
+        <div style="margin-top: 20px; font-size: 0.8em; color: #94a3b8; border-top: 1px solid rgba(255,255,255,0.12); padding-top: 14px;">
+            © 2027 Houssen Mohsinaly. Tous droits réservés. • <a href="index.html" style="color: #93c5fd; text-decoration: none;">Accueil</a> • <a href="diagnostic.html" style="color: #93c5fd; text-decoration: none;">Diagnostic</a>
+        </div>
+    </footer>
+
+</div>
+
+<script>
+    document.querySelectorAll('.faq-item').forEach(item => {
+        item.addEventListener('click', () => item.classList.toggle('active'));
+    });
+</script>
+
+</body>
+</html>
